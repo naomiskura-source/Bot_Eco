@@ -1,0 +1,18 @@
+@bot.command('reemplazar_botellas')
+async def dog(ctx):
+    '''Una vez que llamamos al comando duck, 
+    el programa llama a la función get_duck_image_url'''
+    await ctx.send("¿qué tipo de botella usas?")
+ 
+@bot.command('plástico')
+async def dog(ctx):
+    '''Una vez que llamamos al comando duck, 
+    l programa llama a la función get_duck_image_url'''
+    await ctx.send("usa botellas de mas de un uso, asi cuando la botas la pueden usar de nuevo. otra opcion es usar botellas reutilizables que puedes devolver")
+
+
+@bot.command('vidrio')
+async def dog(ctx):
+    '''Una vez que llamamos al comando duck, 
+    el programa llama a la función get_duck_image_url'''
+    await ctx.send("cuando las botes, botalas en el contenedor especial para vidrio en vez de los contenedores normales")
